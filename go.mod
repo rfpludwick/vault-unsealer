@@ -2,7 +2,7 @@ module github.com/rfpludwick/vault-unsealer
 
 go 1.24.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/hashicorp/vault/api v1.23.0
